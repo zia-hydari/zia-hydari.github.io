@@ -138,6 +138,35 @@
       margin-bottom: 0;
     }
 
+    .pillar-glyphs {
+      display: inline;
+      margin-left: 0.45rem;
+    }
+
+    .pillar-glyphs .tag + .tag {
+      margin-left: 0.25rem;
+    }
+
+    /* Compact Selected Highlights (below Bio) */
+    .highlights {
+      border-top: 1px solid var(--border);
+      padding: 1.35rem 0 1.65rem;
+    }
+
+    .highlights .subhead {
+      margin: 0 0 0.65rem;
+    }
+
+    .highlights ul.paper-list li {
+      margin-bottom: 0.5rem;
+      font-size: 0.96rem;
+      line-height: 1.6;
+    }
+
+    .highlights ul.paper-list li:last-child {
+      margin-bottom: 0;
+    }
+
     /* Collapsible Groups (Mike's update pattern in Narayan's typography) */
     .research-sections {
       border-top: 1px solid var(--border);
@@ -435,7 +464,10 @@
 
     <section class="bio" aria-label="Biography">
       <p>
-        M. Zia Hydari is an Assistant Professor of Business Administration at the University of Pittsburgh School of Business. His research examines the economics, governance, and design of digital technologies across healthcare IT, cybersecurity, enterprise and agentic AI, and software platforms. His work has been published in <em>Management Science</em>, <em>Information Systems Research</em>, <em>Production and Operations Management</em>, <em>Communications of the ACM</em>, <em>Harvard Business Review</em>, and <em>Annals of Emergency Medicine</em>. His research on electronic health records and patient safety has been cited by U.S. federal health agencies including the Agency for Healthcare Research and Quality (AHRQ) and the Office of the National Coordinator for Health IT (ONC). He has presented his work at WISE, CIST, ICIS, INFORMS Healthcare, and the NBER Workshop on the Economics of IT and Digitization.
+        M. Zia Hydari is an Assistant Professor of Business Administration at the University of Pittsburgh School of Business. His research examines the economics, governance, and design of digital technologies across healthcare IT, cybersecurity, enterprise and agentic AI, and software platforms.<span class="pillar-glyphs" aria-label="Core research themes"><span class="tag tag-health-it">health IT</span><span class="tag tag-cyber">cybersecurity</span><span class="tag tag-ai">enterprise AI</span></span>
+      </p>
+      <p>
+        His work has been published in <em>Management Science</em>, <em>Information Systems Research</em>, <em>Production and Operations Management</em>, <em>Communications of the ACM</em>, <em>Harvard Business Review</em>, and <em>Annals of Emergency Medicine</em>. His research on electronic health records and patient safety has been cited by U.S. federal health agencies including the Agency for Healthcare Research and Quality (AHRQ) and the Office of the National Coordinator for Health IT (ONC). He has presented his work at WISE, CIST, ICIS, INFORMS Healthcare, and the NBER Workshop on the Economics of IT and Digitization.
       </p>
       <p>
         In Spring 2027, he will serve as a Distinguished Fellow in the Department of Management Information Systems at Purdue University&rsquo;s Mitch Daniels School of Business. Prior to joining Pitt, he was a Research Scientist at Carnegie Mellon University&rsquo;s Living Analytics Research Centre. Before entering academia, he held software engineering, architecture, and product management roles at Verizon Data Services and Oracle, and advised product development leadership at Verizon as an independent consultant. He serves on the Board of Directors of Veekrypt Corporation, an enterprise cybersecurity startup.
@@ -443,6 +475,24 @@
       <p>
         He holds a Ph.D. in Industrial Administration (Business Technologies) from Carnegie Mellon University&rsquo;s Tepper School of Business, an M.S. in Engineering and Management from the Massachusetts Institute of Technology, an M.S. in Computer Science from the University of Illinois at Urbana-Champaign, and a B.E. in Computer Engineering from NED University of Engineering and Technology.
       </p>
+    </section>
+
+    <section class="highlights" aria-label="Selected Highlights">
+      <h2 class="subhead">Selected Highlights</h2>
+      <ul class="paper-list">
+        <li>
+          Pitt Digital video on &ldquo;Breaking Bad Email Habits: Bracketing the Impact of Simulated Phishing Campaigns.&rdquo;
+          <a class="paper-link" href="https://youtu.be/diKVikKxOBQ" target="_blank" rel="noopener">[Video]</a>
+        </li>
+        <li>
+          <em>Harvard Business Review</em> (2026): &ldquo;To Scale AI Agents Successfully, Think of Them Like Team Members.&rdquo;
+          <a class="paper-link" href="https://hbr.org/2026/03/to-scale-ai-agents-successfully-think-of-them-like-team-members" target="_blank" rel="noopener">[HBR]</a>
+        </li>
+        <li>
+          Forthcoming in <em>Communications of the ACM</em>: &ldquo;Governing Technical Debt in Agentic AI Systems.&rdquo;
+          <a class="paper-link" href="https://doi.org/10.48550/arXiv.2605.29129" target="_blank" rel="noopener">[arXiv]</a>
+        </li>
+      </ul>
     </section>
 
     <section class="research-sections" aria-label="Research">
@@ -522,6 +572,7 @@
           <ol class="paper-list" reversed>
             <li>
               <span class="themes"><span class="tag tag-cyber">cybersecurity</span></span>Hydari, Muhammad Zia, Idris Adjerid, Yingda Lu, and Narayan Ramasubbu. &ldquo;Breaking Bad Email Habits: Bracketing the Impact of Simulated Phishing Campaigns.&rdquo; <span class="status">Resubmitted after major revision; under review at Information Systems Research.</span>
+              <a class="paper-link" href="https://youtu.be/diKVikKxOBQ" target="_blank" rel="noopener">[Video]</a>
             </li>
             <li>
               <span class="themes"><span class="tag tag-cyber">cybersecurity</span></span>Hydari, Muhammad Zia, Yangfan Liang, and Rahul Telang. &ldquo;Sound and Fury, Signifying Nothing? Data Breach Disclosure and Market Discipline.&rdquo; <span class="status">Invited for second-round major revision at Journal of Cybersecurity.</span>
