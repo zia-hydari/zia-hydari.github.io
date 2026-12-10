@@ -255,6 +255,59 @@
       font-style: italic;
     }
 
+    /* Tufte-style inline research-theme tags (matching CV palette) */
+    .themes {
+      display: inline;
+      margin-right: 0.45rem;
+    }
+
+    .tag {
+      display: inline-block;
+      min-width: 5.15rem;
+      padding: 0.1rem 0.32rem;
+      border-radius: 2px;
+      text-align: center;
+      font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.67rem;
+      font-weight: 600;
+      line-height: 1.3;
+      letter-spacing: 0.01em;
+      vertical-align: 0.1em;
+      white-space: nowrap;
+    }
+
+    .themes .tag + .tag {
+      margin-left: 0.2rem;
+    }
+
+    .tag-health-it {
+      background-color: #dce9e4;
+      color: #2f5d50;
+    }
+
+    .tag-health {
+      background-color: #d8e3c4;
+      color: #4b5d2c;
+    }
+
+    .tag-cyber {
+      background-color: #dfe3ef;
+      color: #3a4a73;
+    }
+
+    .tag-ai {
+      background-color: #f2e6d0;
+      color: #7a5b22;
+    }
+
+    .tag-dsr {
+      min-width: auto;
+      padding: 0.06rem 0.34rem;
+      background-color: transparent;
+      color: #616161;
+      border: 1px solid #616161;
+    }
+
     /* Narayan-style Centered Footer */
     footer {
       max-width: 760px;
@@ -332,6 +385,15 @@
         font-size: 0.96rem;
         line-height: 1.6;
       }
+
+      .tag {
+        min-width: 4.7rem;
+        font-size: 0.64rem;
+      }
+
+      .tag-dsr {
+        min-width: auto;
+      }
     }
 
     @media print {
@@ -362,6 +424,8 @@
     <nav class="utility-bar" aria-label="Quick links">
       <a class="cv-link" href="https://drive.google.com/file/d/1ojmvgirR78aaLvGLE3KF0wtIjX9KYIya/view?usp=sharing" target="_blank" rel="noopener">Curriculum Vitae (PDF)</a>
       <span class="sep" aria-hidden="true">&middot;</span>
+      <a href="https://scholar.google.com/citations?user=qbetO1EAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener">Google Scholar</a>
+      <span class="sep" aria-hidden="true">&middot;</span>
       <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=2305760" target="_blank" rel="noopener">SSRN</a>
       <span class="sep" aria-hidden="true">&middot;</span>
       <a href="https://arxiv.org/a/hydari_m_1.html" target="_blank" rel="noopener">arXiv</a>
@@ -383,12 +447,12 @@
 
     <section class="research-sections" aria-label="Research">
       <details>
-        <summary>Published Papers</summary>
+        <summary>Published and Forthcoming Papers</summary>
         <div class="group-content">
           <h2 class="subhead">Peer-Reviewed Journal Articles</h2>
           <ol class="paper-list" reversed>
             <li>
-              Hydari, Muhammad Zia, Raja Iqbal, and Narayan Ramasubbu. Forthcoming. &ldquo;Governing Technical Debt in Agentic AI Systems.&rdquo; <em>Communications of the ACM</em>.
+              <span class="themes"><span class="tag tag-ai">enterprise AI</span></span>Hydari, Muhammad Zia, Raja Iqbal, and Narayan Ramasubbu. Forthcoming. &ldquo;Governing Technical Debt in Agentic AI Systems.&rdquo; <em>Communications of the ACM</em>.
               <a class="paper-link" href="https://doi.org/10.48550/arXiv.2605.29129" target="_blank" rel="noopener">[arXiv]</a>
             </li>
             <li>
@@ -396,35 +460,44 @@
               <a class="paper-link" href="https://doi.org/10.1287/isre.2025.1821" target="_blank" rel="noopener">[DOI]</a>
             </li>
             <li>
-              Gal-Or, Esther, Muhammad Zia Hydari, and Rahul Telang. 2026. &ldquo;Merchants of Vulnerabilities: How Bug Bounty Programs Benefit Software Vendors.&rdquo; <em>Production and Operations Management</em> 35(11): 3895&ndash;3913.
+              <span class="themes"><span class="tag tag-cyber">cybersecurity</span></span>Gal-Or, Esther, Muhammad Zia Hydari, and Rahul Telang. 2026. &ldquo;Merchants of Vulnerabilities: How Bug Bounty Programs Benefit Software Vendors.&rdquo; <em>Production and Operations Management</em> 35(11): 3895&ndash;3913.
               <a class="paper-link" href="https://doi.org/10.1177/10591478261448668" target="_blank" rel="noopener">[DOI]</a>
+              <a class="paper-link" href="https://drive.google.com/file/d/164aOtBjQXyMRmMkPDRPXanD4X0jPZ4Iz/view?usp=sharing" target="_blank" rel="noopener">[PDF]</a>
             </li>
             <li>
-              Hydari, Muhammad Zia, Shalini D. Allam, Eric J. Dueweke, and Rahul Telang. 2026. &ldquo;Brave New Telemedicine: Cognitive Bias and the Anticoagulant Gap in Atrial Fibrillation Care.&rdquo; <em>Production and Operations Management</em> 35(7): 2700&ndash;2717.
+              <span class="themes"><span class="tag tag-health-it">health IT</span></span>Hydari, Muhammad Zia, Shalini D. Allam, Eric J. Dueweke, and Rahul Telang. 2026. &ldquo;Brave New Telemedicine: Cognitive Bias and the Anticoagulant Gap in Atrial Fibrillation Care.&rdquo; <em>Production and Operations Management</em> 35(7): 2700&ndash;2717.
               <a class="paper-link" href="https://doi.org/10.1177/10591478251411043" target="_blank" rel="noopener">[DOI]</a>
             </li>
             <li>
-              Telang, Rahul, and Muhammad Zia Hydari. 2025. &ldquo;Balancing Secrecy and Transparency in Bug Bounty Programs.&rdquo; <em>Communications of the ACM</em> 68(8): 20&ndash;23.
+              <span class="themes"><span class="tag tag-cyber">cybersecurity</span></span>Telang, Rahul, and Muhammad Zia Hydari. 2025. &ldquo;Balancing Secrecy and Transparency in Bug Bounty Programs.&rdquo; <em>Communications of the ACM</em> 68(8): 20&ndash;23.
               <a class="paper-link" href="https://doi.org/10.1145/3724077" target="_blank" rel="noopener">[DOI]</a>
+              <a class="paper-link" href="https://dl.acm.org/doi/epdf/10.1145/3724077" target="_blank" rel="noopener">[PDF]</a>
             </li>
             <li>
-              Hydari, Muhammad Zia, Idris Adjerid, and Aaron D. Striegel. 2023. &ldquo;Health Wearables, Gamification, and Healthful Activity.&rdquo; <em>Management Science</em> 69(7): 3920&ndash;3938.
+              <span class="themes"><span class="tag tag-health-it">health IT</span></span>Hydari, Muhammad Zia, Idris Adjerid, and Aaron D. Striegel. 2023. &ldquo;Health Wearables, Gamification, and Healthful Activity.&rdquo; <em>Management Science</em> 69(7): 3920&ndash;3938.
+              <a class="paper-link" href="https://doi.org/10.1287/mnsc.2022.4581" target="_blank" rel="noopener">[DOI]</a>
+              <a class="paper-link" href="https://drive.google.com/file/d/1YgDPWLiQOR2t-HRJvIkOBjzfkI-pfu2o/view?usp=sharing" target="_blank" rel="noopener">[PDF]</a>
             </li>
             <li>
-              Hydari, Muhammad Zia, Rahul Telang, and William M. Marella. 2019. &ldquo;Saving Patient Ryan&mdash;Can Advanced Electronic Medical Records Make Patient Care Safer?&rdquo; <em>Management Science</em> 65(5): 2041&ndash;2059.
+              <span class="themes"><span class="tag tag-health-it">health IT</span></span>Hydari, Muhammad Zia, Rahul Telang, and William M. Marella. 2019. &ldquo;Saving Patient Ryan&mdash;Can Advanced Electronic Medical Records Make Patient Care Safer?&rdquo; <em>Management Science</em> 65(5): 2041&ndash;2059.
+              <a class="paper-link" href="https://doi.org/10.1287/mnsc.2018.3042" target="_blank" rel="noopener">[DOI]</a>
+              <a class="paper-link" href="https://drive.google.com/file/d/110jiCBUi3knMXGJyCeAp6l0F8PcHaUgp/view?usp=drive_link" target="_blank" rel="noopener">[PDF]</a>
             </li>
             <li>
-              Carlson, Jestin N., Krista M. Foster, Jesse M. Pines, Christopher K. Corbit, Michael J. Ward, Muhammad Zia Hydari, and Arvind Venkat. 2018. &ldquo;Provider and Practice Factors Associated With Emergency Physicians&rsquo; Being Named in a Malpractice Claim.&rdquo; <em>Annals of Emergency Medicine</em> 71(2): 157&ndash;164.
+              <span class="themes"><span class="tag tag-health">health</span></span>Carlson, Jestin N., Krista M. Foster, Jesse M. Pines, Christopher K. Corbit, Michael J. Ward, Muhammad Zia Hydari, and Arvind Venkat. 2018. &ldquo;Provider and Practice Factors Associated With Emergency Physicians&rsquo; Being Named in a Malpractice Claim.&rdquo; <em>Annals of Emergency Medicine</em> 71(2): 157&ndash;164.
+              <a class="paper-link" href="https://www.sciencedirect.com/science/article/pii/S0196064417307862" target="_blank" rel="noopener">[ScienceDirect]</a>
             </li>
             <li>
-              Hydari, Muhammad Zia, Rahul Telang, and William M. Marella. 2015. &ldquo;Electronic Health Records and Patient Safety.&rdquo; <em>Communications of the ACM</em> 58(11): 30&ndash;32.
+              <span class="themes"><span class="tag tag-health-it">health IT</span></span>Hydari, Muhammad Zia, Rahul Telang, and William M. Marella. 2015. &ldquo;Electronic Health Records and Patient Safety.&rdquo; <em>Communications of the ACM</em> 58(11): 30&ndash;32.
+              <a class="paper-link" href="https://doi.org/10.1145/2822515" target="_blank" rel="noopener">[DOI]</a>
+              <a class="paper-link" href="https://dl.acm.org/doi/epdf/10.1145/2822515" target="_blank" rel="noopener">[PDF]</a>
             </li>
           </ol>
 
           <h2 class="subhead">Practitioner Publications</h2>
           <ol class="paper-list" reversed>
             <li>
-              Telang, Rahul, Muhammad Zia Hydari, and Raja Iqbal. 2026. &ldquo;To Scale AI Agents Successfully, Think of Them Like Team Members.&rdquo; <em>Harvard Business Review</em>, September&ndash;October 2026 (first published in <em>HBR Digital</em>, March 23, 2026).
+              <span class="themes"><span class="tag tag-cyber">cybersecurity</span><span class="tag tag-ai">enterprise AI</span></span>Telang, Rahul, Muhammad Zia Hydari, and Raja Iqbal. 2026. &ldquo;To Scale AI Agents Successfully, Think of Them Like Team Members.&rdquo; <em>Harvard Business Review</em>, September&ndash;October 2026 (first published in <em>HBR Digital</em>, March 23, 2026).
               <a class="paper-link" href="https://hbr.org/2026/03/to-scale-ai-agents-successfully-think-of-them-like-team-members" target="_blank" rel="noopener">[HBR]</a>
             </li>
           </ol>
@@ -432,7 +505,7 @@
           <h2 class="subhead">Refereed Conference Proceedings</h2>
           <ol class="paper-list" reversed>
             <li>
-              Hydari, Muhammad Zia, Martin S. Gaynor, and Rahul Telang. 2012. &ldquo;Is Patient Data Better Protected in Competitive Healthcare Markets?&rdquo; <em>ICIS 2012 Proceedings</em>.
+              <span class="themes"><span class="tag tag-health-it">health IT</span><span class="tag tag-cyber">cybersecurity</span></span>Hydari, Muhammad Zia, Martin S. Gaynor, and Rahul Telang. 2012. &ldquo;Is Patient Data Better Protected in Competitive Healthcare Markets?&rdquo; <em>ICIS 2012 Proceedings</em>.
               <a class="paper-link" href="https://aisel.aisnet.org/icis2012/proceedings/ISSecurity/9" target="_blank" rel="noopener">[AISeL]</a>
             </li>
             <li>
@@ -448,25 +521,25 @@
           <h2 class="subhead">Working Papers</h2>
           <ol class="paper-list" reversed>
             <li>
-              Hydari, Muhammad Zia, Idris Adjerid, Yingda Lu, and Narayan Ramasubbu. &ldquo;Breaking Bad Email Habits: Bracketing the Impact of Simulated Phishing Campaigns.&rdquo; <span class="status">Resubmitted after major revision; under review at Information Systems Research.</span>
+              <span class="themes"><span class="tag tag-cyber">cybersecurity</span></span>Hydari, Muhammad Zia, Idris Adjerid, Yingda Lu, and Narayan Ramasubbu. &ldquo;Breaking Bad Email Habits: Bracketing the Impact of Simulated Phishing Campaigns.&rdquo; <span class="status">Resubmitted after major revision; under review at Information Systems Research.</span>
             </li>
             <li>
-              Hydari, Muhammad Zia, Yangfan Liang, and Rahul Telang. &ldquo;Sound and Fury, Signifying Nothing? Data Breach Disclosure and Market Discipline.&rdquo; <span class="status">Invited for second-round major revision at Journal of Cybersecurity.</span>
+              <span class="themes"><span class="tag tag-cyber">cybersecurity</span></span>Hydari, Muhammad Zia, Yangfan Liang, and Rahul Telang. &ldquo;Sound and Fury, Signifying Nothing? Data Breach Disclosure and Market Discipline.&rdquo; <span class="status">Invited for second-round major revision at Journal of Cybersecurity.</span>
             </li>
             <li>
-              Hydari, Muhammad Zia, and Raja Iqbal. &ldquo;The Token Not Taken: Sampling, State, and the Stochasticity of AI Agents.&rdquo; <span class="status">Invited for major revision at Communications of the Association for Information Systems.</span>
+              <span class="themes"><span class="tag tag-ai">enterprise AI</span></span>Hydari, Muhammad Zia, and Raja Iqbal. &ldquo;The Token Not Taken: Sampling, State, and the Stochasticity of AI Agents.&rdquo; <span class="status">Invited for major revision at Communications of the Association for Information Systems.</span>
             </li>
             <li>
-              Hydari, Muhammad Zia, and Rahul Telang. &ldquo;Mythinformation: Frontier AI Security Screening and the Economics of App-Store Trust.&rdquo;
+              <span class="themes"><span class="tag tag-cyber">cybersecurity</span><span class="tag tag-ai">enterprise AI</span></span>Hydari, Muhammad Zia, and Rahul Telang. &ldquo;Mythinformation: Frontier AI Security Screening and the Economics of App-Store Trust.&rdquo;
             </li>
             <li>
-              Hydari, Muhammad Zia, Raja Iqbal, Narayan Ramasubbu, and Fahad Shah. &ldquo;Modeling Agentic Technical Debt and Stochastic Tax: A Standalone Framework for Measurement, Simulation, and Dashboarding.&rdquo;
+              <span class="themes"><span class="tag tag-ai">enterprise AI</span></span>Hydari, Muhammad Zia, Raja Iqbal, Narayan Ramasubbu, and Fahad Shah. &ldquo;Modeling Agentic Technical Debt and Stochastic Tax: A Standalone Framework for Measurement, Simulation, and Dashboarding.&rdquo;
             </li>
             <li>
-              Hydari, Muhammad Zia, Narayan Ramasubbu, Bilal Wahid, and Ahmed Abbasi. &ldquo;Brand New World: Designing Brand-First Generative AI for Advertising Media Production.&rdquo;
+              <span class="themes"><span class="tag tag-ai">enterprise AI</span><span class="tag tag-dsr">DSR</span></span>Hydari, Muhammad Zia, Narayan Ramasubbu, Bilal Wahid, and Ahmed Abbasi. &ldquo;Brand New World: Designing Brand-First Generative AI for Advertising Media Production.&rdquo;
             </li>
             <li>
-              Hydari, Muhammad Zia, Rehan Jalil, and Rahul Telang. &ldquo;To Build Ambitious AI Agents, Make Their Mistakes Reversible.&rdquo;
+              <span class="themes"><span class="tag tag-cyber">cybersecurity</span><span class="tag tag-ai">enterprise AI</span></span>Hydari, Muhammad Zia, Rehan Jalil, and Rahul Telang. &ldquo;To Build Ambitious AI Agents, Make Their Mistakes Reversible.&rdquo;
             </li>
             <li>
               Hydari, Muhammad Zia, and Narayan Ramasubbu. &ldquo;An Offer They Can&rsquo;t Refuse? Necessary Courtship in Digital Platform Ecosystems.&rdquo;
@@ -479,16 +552,16 @@
           <h2 class="subhead">Work in Progress</h2>
           <ol class="paper-list" reversed>
             <li>
-              Hydari, Muhammad Zia, Muhammad Yasir Khan, Narayan Ramasubbu, and Sheharyar Ahmad. &ldquo;A Misconception Is a Terrible Thing to Waste: Designing Instruction from What Learners Get Wrong.&rdquo;
+              <span class="themes"><span class="tag tag-ai">enterprise AI</span><span class="tag tag-dsr">DSR</span></span>Hydari, Muhammad Zia, Muhammad Yasir Khan, Narayan Ramasubbu, and Sheharyar Ahmad. &ldquo;A Misconception Is a Terrible Thing to Waste: Designing Instruction from What Learners Get Wrong.&rdquo;
             </li>
             <li>
-              Hydari, Muhammad Zia, Razi Masood, and Narayan Ramasubbu. &ldquo;Design of a Virtual Reality System for Cognitive Therapy for Alzheimer&rsquo;s Patients.&rdquo;
+              <span class="themes"><span class="tag tag-health-it">health IT</span><span class="tag tag-dsr">DSR</span></span>Hydari, Muhammad Zia, Razi Masood, and Narayan Ramasubbu. &ldquo;Design of a Virtual Reality System for Cognitive Therapy for Alzheimer&rsquo;s Patients.&rdquo;
             </li>
             <li>
-              Hydari, Muhammad Zia, and Muhammad Yasir Khan. &ldquo;Remote Delivery of Behavioral Therapy for Perinatal Mental Health through Digital Clinics in Low-Resource Settings: A Randomized Controlled Trial.&rdquo; <span class="status">(IRB approved; initial feasibility data collected.)</span>
+              <span class="themes"><span class="tag tag-health-it">health IT</span></span>Hydari, Muhammad Zia, and Muhammad Yasir Khan. &ldquo;Remote Delivery of Behavioral Therapy for Perinatal Mental Health through Digital Clinics in Low-Resource Settings: A Randomized Controlled Trial.&rdquo; <span class="status">(IRB approved; initial feasibility data collected.)</span>
             </li>
             <li>
-              Hydari, Muhammad Zia, and Eric Dueweke. &ldquo;Channel Lock-In and the Compounding of Service Recovery Gaps in Telemedicine: Evidence from Atrial Fibrillation Care.&rdquo;
+              <span class="themes"><span class="tag tag-health-it">health IT</span></span>Hydari, Muhammad Zia, and Eric Dueweke. &ldquo;Channel Lock-In and the Compounding of Service Recovery Gaps in Telemedicine: Evidence from Atrial Fibrillation Care.&rdquo;
             </li>
             <li>
               Fan, Changran, Muhammad Zia Hydari, Narayan Ramasubbu, and Brian Dunn. &ldquo;Firms&rsquo; Digital Response During COVID-19 and Sales Growth: Evidence from 27 Countries.&rdquo;
@@ -565,6 +638,8 @@
   <footer>
     <div>
       <a href="https://drive.google.com/file/d/1ojmvgirR78aaLvGLE3KF0wtIjX9KYIya/view?usp=sharing" target="_blank" rel="noopener">Curriculum Vitae (PDF)</a>
+      <span class="sep" aria-hidden="true">&middot;</span>
+      <a href="https://scholar.google.com/citations?user=qbetO1EAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener">Google Scholar</a>
       <span class="sep" aria-hidden="true">&middot;</span>
       <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=2305760" target="_blank" rel="noopener">SSRN</a>
       <span class="sep" aria-hidden="true">&middot;</span>
